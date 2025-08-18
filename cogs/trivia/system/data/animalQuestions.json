@@ -1,0 +1,382 @@
+{
+  "questions": {
+    "Acanti": {
+      "id": "001",
+      "imagePath": "images/animals/silhouettes/Acanti-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Acanti-solved.png",
+      "answer": "Acanti",
+      "alternativeAnswers": ["acanti"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Archangel": {
+      "id": "002",
+      "imagePath": "images/animals/silhouettes/Archangel-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Archangel-solved.png",
+      "answer": "Archangel",
+      "alternativeAnswers": ["archangel"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Boar": {
+      "id": "003",
+      "imagePath": "images/animals/silhouettes/Boar-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Boar-solved.png",
+      "answer": "Boar",
+      "alternativeAnswers": ["boar"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Bear": {
+      "id": "004",
+      "imagePath": "images/animals/silhouettes/Bear-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Bear-solved.png",
+      "answer": "Bear",
+      "alternativeAnswers": ["bear", "grizzly bear", "grizzly"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Borealynx": {
+      "id": "005",
+      "imagePath": "images/animals/silhouettes/Borealynx-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Borealynx-solved.png",
+      "answer": "Borealynx",
+      "alternativeAnswers": ["borealynx"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Cinder": {
+      "id": "006",
+      "imagePath": "images/animals/silhouettes/Cinder-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Cinder-solved.png",
+      "answer": "Cinder",
+      "alternativeAnswers": ["cinder"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Clawcher": {
+      "id": "007",
+      "imagePath": "images/animals/silhouettes/Clawcher-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Clawcher-solved.png",
+      "answer": "Clawcher",
+      "alternativeAnswers": ["clawcher"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Creeper": {
+      "id": "008",
+      "imagePath": "images/animals/silhouettes/Creeper-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Creeper-solved.png",
+      "answer": "Creeper",
+      "alternativeAnswers": ["creeper"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Donkey": {
+      "id": "009",
+      "imagePath": "images/animals/silhouettes/Donkey-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Donkey-solved.png",
+      "answer": "Donkey",
+      "alternativeAnswers": ["donkey"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Dummy": {
+      "id": "010",
+      "imagePath": "images/animals/silhouettes/Dummy-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Dummy-solved.png",
+      "answer": "Dummy",
+      "alternativeAnswers": ["dummy"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Elk": {
+      "id": "011",
+      "imagePath": "images/animals/silhouettes/Elk-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Elk-solved.png",
+      "answer": "Elk",
+      "alternativeAnswers": ["elk"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Ender_dragon": {
+      "id": "012",
+      "imagePath": "images/animals/silhouettes/Ender_dragon-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Ender_dragon-solved.png",
+      "answer": "Ender Dragon",
+      "alternativeAnswers": ["ender dragon", "ender_dragon", "enderdragon", "end dragon"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Endermen": {
+      "id": "013",
+      "imagePath": "images/animals/silhouettes/Endermen-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Endermen-solved.png",
+      "answer": "Endermen",
+      "alternativeAnswers": ["endermen", "enderman", "ender man", "ender men"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Fire_drake": {
+      "id": "014",
+      "imagePath": "images/animals/silhouettes/Fire_drake-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Fire_drake-solved.png",
+      "answer": "Fire Drake",
+      "alternativeAnswers": ["fire drake", "firedrake"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Flower monster": {
+      "id": "015",
+      "imagePath": "images/animals/silhouettes/Flower_monster-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Flower_monster-solved.png",
+      "answer": "Flower Monster",
+      "alternativeAnswers": ["flower monster", "flower_moster"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Hen": {
+      "id": "016",
+      "imagePath": "images/animals/silhouettes/Hen-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Hen-solved.png",
+      "answer": "Hen",
+      "alternativeAnswers": ["hen"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Hippo": {
+      "id": "017",
+      "imagePath": "images/animals/silhouettes/Hippo-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Hippo-solved.png",
+      "answer": "Hippo",
+      "alternativeAnswers": ["hippo"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Horse": {
+      "id": "018",
+      "imagePath": "images/animals/silhouettes/Horse-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Horse-solved.png",
+      "answer": "Horse",
+      "alternativeAnswers": ["horse"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Jellyfish": {
+      "id": "019",
+      "imagePath": "images/animals/silhouettes/Jellyfish-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Jellyfish-solved.png",
+      "answer": "Jellyfish",
+      "alternativeAnswers": ["jellyfish", "jelly fish"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Kangaroo": {
+      "id": "020",
+      "imagePath": "images/animals/silhouettes/Kangaroo-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Kangaroo-solved.png",
+      "answer": "Kangaroo",
+      "alternativeAnswers": ["kangaroo"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Rathornis": {
+      "id": "021",
+      "imagePath": "images/animals/silhouettes/Rathornis-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Rathornis-solved.png",
+      "answer": "Rathornis",
+      "alternativeAnswers": ["rathornis"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Rabbit": {
+      "id": "022",
+      "imagePath": "images/animals/silhouettes/Rabbit-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Rabbit-solved.png",
+      "answer": "Rabbit",
+      "alternativeAnswers": ["rabbit"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Pyrantha": {
+      "id": "023",
+      "imagePath": "images/animals/silhouettes/Pyrantha-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Pyrantha-solved.png",
+      "answer": "Pyrantha",
+      "alternativeAnswers": ["pyrantha"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Nyctalus": {
+      "id": "024",
+      "imagePath": "images/animals/silhouettes/Nyctalus-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Nyctalus-solved.png",
+      "answer": "Nyctalus",
+      "alternativeAnswers": ["nyctalus"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Skeleton": {
+      "id": "025",
+      "imagePath": "images/animals/silhouettes/Skeleton-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Skeleton-solved.png",
+      "answer": "Skeleton",
+      "alternativeAnswers": ["skeleton"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Mouse": {
+      "id": "026",
+      "imagePath": "images/animals/silhouettes/Mouse-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Mouse-solved.png",
+      "answer": "Mouse",
+      "alternativeAnswers": ["mouse"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Moose": {
+      "id": "027",
+      "imagePath": "images/animals/silhouettes/Moose-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Moose-solved.png",
+      "answer": "Moose",
+      "alternativeAnswers": ["moose"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Lobster_king": {
+      "id": "028",
+      "imagePath": "images/animals/silhouettes/Lobster_king-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Lobster_king-solved.png",
+      "answer": "Lobster King",
+      "alternativeAnswers": ["lobster king", "lobsterking"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Lacorial": {
+      "id": "029",
+      "imagePath": "images/animals/silhouettes/Lacorial-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Lacorial-solved.png",
+      "answer": "Lacorial",
+      "alternativeAnswers": ["lacorial"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Scorphex": {
+      "id": "030",
+      "imagePath": "images/animals/silhouettes/Scorphex-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Scorphex-solved.png",
+      "answer": "Scorphex",
+      "alternativeAnswers": ["scorphex"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Zombie_tank": {
+      "id": "031",
+      "imagePath": "images/animals/silhouettes/Zombie_tank-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Zombie_tank-solved.png",
+      "answer": "Zombie Tank",
+      "alternativeAnswers": ["zombie tank", "zombietank, tank zombie", "tankzombie", "tank"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Zombie_spearmen": {
+      "id": "032",
+      "imagePath": "images/animals/silhouettes/Zombie_spearmen-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Zombie_spearmen-solved.png",
+      "answer": "Zombie Spearmen",
+      "alternativeAnswers": ["zombie spearmen", "zombiespearmen", "zombie spearman", "zombiespearman", "spearmen zombie", "spearman zombie", "spearmenzombie", "spearmanzombie", "spearmen", "spearman"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Zombie": {
+      "id": "033",
+      "imagePath": "images/animals/silhouettes/Zombie-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Zombie-solved.png",
+      "answer": "Zombie",
+      "alternativeAnswers": ["zombie"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Zombie_raider": {
+      "id": "034",
+      "imagePath": "images/animals/silhouettes/Zombie_raider-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Zombie_raider-solved.png",
+      "answer": "Zombie Raider",
+      "alternativeAnswers": ["zombie raider", "zombiaraider", "raider zombie", "raiderzombie", "raider"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Zombie_mutant": {
+      "id": "035",
+      "imagePath": "images/animals/silhouettes/Zombie_mutant-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Zombie_mutant-solved.png",
+      "answer": "Zombie Mutant",
+      "alternativeAnswers": ["zombie mutant", "zombiemutant", "mutant zombie", "mutantzombie", "mutant"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Zombie_crawling": {
+      "id": "036",
+      "imagePath": "images/animals/silhouettes/Zombie_crawling-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Zombie_crawling-solved.png",
+      "answer": "Zombie Crawling",
+      "alternativeAnswers": ["zombie crawling", "zombiecrawling", "crawling zombie", "crawlingzombie", "crawling", "crawler"],
+      "difficulty": "hard",
+      "category": "Uncategorized"
+    },
+    "Wolf_gray": {
+      "id": "037",
+      "imagePath": "images/animals/silhouettes/Wolf_gray-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Wolf_gray-solved.png",
+      "answer": "Gray Wolf",
+      "alternativeAnswers": ["gray wolf", "wolf gray", "wolfgray", "wolf"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Turtle": {
+      "id": "038",
+      "imagePath": "images/animals/silhouettes/Turtle-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Turtle-solved.png",
+      "answer": "Turtle",
+      "alternativeAnswers": ["turtle"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Spiralite": {
+      "id": "039",
+      "imagePath": "images/animals/silhouettes/Spiralite-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Spiralite-solved.png",
+      "answer": "Spiralite",
+      "alternativeAnswers": ["spiralite"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    },
+    "Spider": {
+      "id": "040",
+      "imagePath": "images/animals/silhouettes/Spider-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Spider-solved.png",
+      "answer": "Spider",
+      "alternativeAnswers": ["spider"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Snake": {
+      "id": "041",
+      "imagePath": "images/animals/silhouettes/Snake-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Snake-solved.png",
+      "answer": "Snake",
+      "alternativeAnswers": ["snake"],
+      "difficulty": "easy",
+      "category": "Uncategorized"
+    },
+    "Shark": {
+      "id": "042",
+      "imagePath": "images/animals/silhouettes/Shark-silhouette.png",
+      "imagePathSolved": "images/animals/solved/Shark-solved.png",
+      "answer": "Shark",
+      "alternativeAnswers": ["shark"],
+      "difficulty": "medium",
+      "category": "Uncategorized"
+    }
+  }
+}
