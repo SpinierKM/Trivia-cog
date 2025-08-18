@@ -10,28 +10,24 @@ class QuestionTypes {
                 name: 'Animal Silhouette',
                 description: 'Guess the animal from its silhouette',
                 difficulty: 'medium',
-                timeout: 60000, // 60 seconds
                 pointsBase: 10
             },
             [this.ANIMAL_CLOSEUP]: {
                 name: 'Animal Close-up',
                 description: 'Guess the animal from a close-up image',
                 difficulty: 'easy',
-                timeout: 45000, // 45 seconds
                 pointsBase: 5
             },
             [this.ANIMAL_HABITAT]: {
                 name: 'Animal Habitat',
                 description: 'Guess the animal from its natural habitat',
                 difficulty: 'hard',
-                timeout: 90000, // 90 seconds
                 pointsBase: 15
             },
             [this.ANIMAL_SOUND]: {
                 name: 'Animal Sound',
                 description: 'Guess the animal from its sound',
                 difficulty: 'hard',
-                timeout: 30000, // 30 seconds
                 pointsBase: 20
             }
         };
